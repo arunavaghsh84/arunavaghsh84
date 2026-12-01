@@ -1,4 +1,4 @@
-# Arunava Ghosh
+**Arunava Ghosh**
 
 **Senior Full-Stack Engineer · Technical Architect · SaaS & AI Application Developer**
 
@@ -6,14 +6,14 @@ I build business-focused web applications, SaaS platforms, and scalable backend 
 
 🌐 **Portfolio:** [arunavaghosh.com](https://www.arunavaghosh.com/)
 
-## About me
+**About me**
 
 - Designing and developing SaaS products and multi-tenant business applications
 - Building backend services, REST APIs, integrations, and data models
 - Developing AI-powered applications and LLM-enabled workflows
 - Shipping full-stack products with maintainable architecture and reliable deployments
 
-## Tech stack
+**Tech stack**
 
 **Languages:** PHP, JavaScript, TypeScript, SQL  
 **Backend:** Laravel, Node.js, NestJS, Express  
@@ -22,7 +22,7 @@ I build business-focused web applications, SaaS platforms, and scalable backend 
 **Cloud & DevOps:** AWS, Docker, Nginx, PM2, Vercel, Supabase  
 **Engineering:** REST APIs, Multi-tenancy, System Design, CI/CD
 
-## Selected repositories
+**Selected repositories**
 
 | Project | Focus |
 |---|---|
@@ -38,9 +38,9 @@ I build business-focused web applications, SaaS platforms, and scalable backend 
 | [E-commerce Platform](https://github.com/arunavaghsh84/e-commerce-platform) | Full-stack commerce application |
 | [Laravel Multitenancy](https://github.com/arunavaghsh84/laravel-multitenancy) | Multi-tenant Laravel implementation |
 
-## Let's connect
+**Let's connect**
 
 - **Website:** [www.arunavaghosh.com](https://www.arunavaghosh.com/)
-- **GitHub:** [@arunavaghsh84](https://github.com/arunavaghsh84)
+- **LinkedIn:** [linkedin.com/in/arunava-ghosh-6a0215121](https://www.linkedin.com/in/arunava-ghosh-6a0215121/)
 
 *Open to meaningful engineering collaborations, SaaS opportunities, and long-term technology partnerships.*
